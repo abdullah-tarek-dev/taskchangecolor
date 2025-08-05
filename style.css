@@ -1,0 +1,28 @@
+body{
+    display: flex;
+    justify-content: center;
+    background-color: #f0f0f0;
+    gap:40px;
+}
+
+.red , .black, .white, .yellow {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+     border: 2px solid black;
+     margin-top: 40px;
+     cursor: pointer;
+}
+.red {
+    background-color: red;
+}
+.black {
+    background-color: black;
+}
+.white {
+    background-color: white;
+}
+.yellow {
+    background-color: yellow;
+   
+}
